@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./login.css">
+    <style>
+body{
+    background-image: url(https://cdn.wallpapersafari.com/21/46/8XgjoM.jpg);
+    background-size: cover;
+    
+}
+form [type="text"]{
+    margin-left: 50px;
+    height: 35px;
+    width: 400px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+form [type="password"]{
+    margin-left: 50px;
+    height: 35px;
+    width: 400px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+    
+    
+}
+h1{
+    text-align: center;
+    padding-top: 30px;
+   
+}
+
+.anandh{
+    text-align: center;
+    color: black;
+    margin-bottom: 10px;
+    
+    
+}
+.navani{
+    text-align: center;
+    margin-bottom: 30px;
+    
+    
+}
+button{
+    margin-left: 200px;
+    border: none;
+    margin-bottom: 30px;
+    font-weight: 700;
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: lightslategray;
+}
+.anandh a{
+    text-decoration: none;
+    color: black;
+}
+.navani a{
+    text-decoration: none;
+    color: black;
+}
+form{
+    border: 1px solid black;
+    height: 400px;
+    width: 500px;
+    margin: auto;
+    margin-top: 130px;
+    border-radius: 20px;
+    border: none;
+    backdrop-filter: blur(50px);
+    box-shadow: 0px 0px 20px 5px gray;
+    
+}
+button a{
+    text-decoration: none;
+}
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-position: center;
+}
+
+/* LAPTOP / DESKTOP  */
+
+
+/* TABLET VIEW (max-width: 992px) */
+@media (max-width: 992px){
+
+    form{
+        width: 420px;
+        height: auto;
+        padding-bottom: 30px;
+        margin-top: 200px;
+    }
+
+    form [type="text"],
+    form [type="password"]{
+        width: 320px;
+        margin-left: 50px;
+    }
+
+    button{
+        margin-left: 160px;
+    }
+}
+
+
+/* ===============================
+   MOBILE VIEW (max-width: 600px)
+================================ */
+@media (max-width: 600px){
+
+    form{
+        width: 90%;
+        height: auto;
+        margin-top: 80px;
+        padding-bottom: 30px;
+    }
+
+    form [type="text"],
+    form [type="password"]{
+        width: 85%;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+
+    button{
+        width: 120px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    .anandh,
+    .navani{
+        font-size: 14px;
+    }
+}
+
+
+/* ===============================
+   SMALL MOBILE (max-width: 400px)
+================================ */
+@media (max-width: 400px){
+
+    h1{
+        font-size: 22px;
+    }
+
+    form [type="text"],
+    form [type="password"]{
+        height: 32px;
+    }
+
+    button{
+        height: 32px;
+        font-size: 14px;
+    }
+}
+
+ 
+    </style>
+</head>
+<body>
+    
+    <form action="#">
+        <h1>Sign In</h1>
+        <input type="text" name="" id="" placeholder="Enter Your Name"><br>
+        <input type="password" name="" id="" placeholder="Enter Your Password">
+        <button><a href="./coffee.html">Login</a></button>
+        <div class="anandh">
+            <p>forget password <a href="another page">Reset</a></p>
+        </div>
+        
+        <div class="navani">
+            <p>if dont have account <a href="another page">Another page</a></p>
+        </div>
+        
+
+    </form>
+</body>
+</html>

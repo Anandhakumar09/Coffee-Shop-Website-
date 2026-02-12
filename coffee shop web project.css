@@ -1,0 +1,623 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    margin-left: 160px;
+}
+nav{
+    display: flex;
+    height: 150px;
+    width: 100%;
+}
+.icon{
+    margin-top: 68px;
+    margin-left: 20px;
+    gap: 30px;
+    font-weight: 100;
+    font-size: 15px;
+}
+.logo img{
+    height: 160px;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color: rgb(83, 8, 8);
+    font-weight: 600;
+}
+
+.marque{
+    
+    text-align: center;
+    height: 35px;
+    padding-top: 10px;
+    color: white;
+    background-color: rgb(77, 9, 9);
+}
+.video{
+    height: 100vh;
+    width: 100%;
+    
+}
+.video video{
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+}
+.title p{
+    margin-top: 30px;
+    color: gray;
+    text-align: center;
+    font-size: 20px;
+}
+.price{
+    margin-top: 10px;
+    color: gray;
+    text-align: center;
+    font-size: 20px;
+}
+h1{
+    text-align: center;
+    margin-top: 40px;
+}
+.img img{
+    height: 200px;
+    width: 250px;
+}
+a button{
+    margin-left: 30px;
+    margin-top: 30px;
+    height: 35px;
+    width: 190px;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: rgb(75, 10, 10);
+    color: white;
+    border: none;
+}
+button{
+     margin-left: 30px;
+    margin-top: 30px;
+    height: 35px;
+    width: 190px;
+    background-color: rgb(75, 10, 10);
+    color: white;
+    border: none;
+}
+.productbox{
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+}
+.background img{
+    border: 1px solid;
+}
+.paragraph p{
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+.paragrap p{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: white;
+}
+h2{
+    text-align: center;
+    font-weight: 1000px;
+    font-size: 40px;
+    margin-top: 50px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    color: rgb(53, 52, 52);
+}
+.para{
+    margin-top: 30px;
+    height: 500px;
+    background-size: cover;
+    background-image: url(./image/background\ our\ coff.jpg);
+    box-shadow: 0px 0px 15px 4px;
+}
+.button button{
+    height: 45px;
+    font-weight: 900;
+    margin-top: 50px;
+    border: none;
+    margin-left: 560px;
+    box-shadow: 0px 0px 10px 5px rgb(104, 32, 32);
+}
+.box{
+    height: 300px;
+    width: 300px;
+    margin-top: 40px;
+}
+.logos img{
+   margin-left: 100px;
+   height: 90px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+.tit h3{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+.tit p{
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+}
+.contain{
+    display: flex;
+    justify-content: space-evenly;
+}
+.headline h1{
+    font-size: 35px;
+}
+.imgmain{
+    height: 450px;
+    width: 400px;
+    margin-top: 40px;
+}
+.boxs{
+   display: flex;
+   justify-content: space-evenly;
+   transition-duration: 1s;
+   transition-property: initial;
+   transform: translatez(50px);
+
+   
+}
+.im h1{
+    padding-top: 200px;
+}
+.im1 h1{
+
+    padding-top: 200px;
+}
+.im2 h1{
+    padding-top: 200px;
+}
+.im img{
+    height: 450px;
+    width: 400px; 
+    background-size: cover;
+   box-shadow: 0px 0px 10px 4px rgb(114, 35, 35);
+    
+}
+.im img:hover{
+    transform: scale(1.1);
+}
+.im1 img{
+    height: 450px;
+    width: 400px; 
+    background-size: cover;
+    box-shadow: 0px 0px 10px 7px rgb(184, 180, 180);
+}
+.im1 img:hover{
+    transform: scale(1.1);
+}
+.im2 img{
+    height: 450px;
+    width: 400px; 
+    background-size: cover;
+    box-shadow: 0px 0px 10px 5px gray;
+   
+}
+.im2 img:hover{
+    transform: scale(1.1);
+}
+.journalimg img{
+    height: 500px;
+    width: 100%;
+    margin-top: 30px;
+    box-shadow: 0px 0px 15px 5px rgb(114, 35, 35);
+}
+.journal h1{
+   font-size: 40px;
+}
+.brewingvideo video{
+    margin-top: 30px;
+    width: 100%;
+    height: 600px;
+}
+.yourstorylogo img{
+    height: 250px;
+    width: 400px;
+    margin-left: 473px;
+}
+.featur h1{
+    margin-top: 40px;
+}
+.paraaa p{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.paara p{
+    text-align: center;
+    color: gray;
+}
+.hed img{
+    margin-left: 480px;
+    height: 250px;
+}
+.paaara p{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.content p{
+    text-align: center;
+    color: gray;
+}
+.im6 img{
+    margin-left: 550px;
+    height: 250px;
+}
+.headers p{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.s p{
+    text-align: center;
+}
+.imm img{
+    margin-left: 520px;
+    height: 250px;
+    
+}
+.heed p{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.small p{
+     text-align: center;
+    color: gray;
+}
+.s p{
+    text-align: center;
+    color: gray;
+}
+.story h1{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.smallstory p{
+    text-align: center;
+    color: gray;
+}
+.but button{
+    width: 160px;
+    margin-left: 600px;
+    margin-top: 50px;
+    border: none;
+
+    box-shadow: 0px 0px 10px 5px rgb(121, 43, 43);
+}
+.backimg{
+    height: 500px;
+    width: 100%;
+    margin-top: 50px;
+    background-size: cover;
+    background-image: url(./image/background\ coffeee.jpg);
+    box-shadow: 0px 0px 10px 5px;
+}
+.p p{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    padding-top: 200px;
+}
+.butt button{
+    width: 150px;
+    margin-left: 600px;
+    margin-top: 60px;
+    background-color: black;
+    border: 1px solid brown;
+}
+
+
+.containers{
+            display: flex;
+        }
+        .con p{
+             height: 200px;
+             text-align: center;
+            width:200px;
+            margin-top: 130px;
+            margin-left: 100px;
+            
+            
+        }
+        .nextcon{
+            height: 200px;
+            text-align: center;
+            width:200px;
+            margin-top: 130px;
+            margin-left: 100px;
+        }
+        .i img{
+            height: 150px;
+            width: 200px;
+            margin-top: 90px;
+            margin-left: 160px;
+        }
+        .i .contact p{
+            text-align: center;
+             margin-left: 150px;
+             height: 30px;
+        }
+        .iicon p{
+           margin-top: 180px;
+           margin-left: 110px;
+        }
+        .iicon p i{
+             margin-top: 10px;
+             
+        }
+        .foot p{
+            background-color: rgb(82, 14, 14);
+            height: 50px;
+            border: 1px solid;
+            text-align: center;
+            padding-top: 16px;
+            color: white;
+            margin-top: 30px;
+        }
+
+@media (max-width: 1000px){
+
+/* ===== NAVBAR ===== */
+
+nav{
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+}
+
+.logo img{
+    height: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+ul{
+    flex-direction: column;
+    margin-left: 0;
+    margin-top: 15px;
+    gap: 15px;
+    align-items: center;
+}
+
+ul li a{
+    font-size: 15px;
+}
+
+.icon{
+    margin: 10px auto;
+    font-size: 14px;
+}
+
+.icon a{
+    margin-left: 0;
+}
+
+.marque{
+    font-size: 14px;
+}
+
+/* ===== VIDEO ===== */
+
+.video{
+    height: auto;
+}
+
+.video video{
+    width: 100%;
+    height: 380px;
+}
+
+/* ===== PRODUCT SECTION ===== */
+
+.productbox{
+    flex-direction: column;
+    gap: 25px;
+}
+
+.img img{
+    width: 220px;
+    height: 170px;
+    display: block;
+    margin: auto;
+}
+
+.title p,
+.price{
+    font-size: 17px;
+}
+
+/* ===== BUTTONS ===== */
+
+a button,
+button{
+    display: block;
+    margin: 20px auto;
+    width: 160px;
+    height: 35px;
+    font-size: 15px;
+}
+
+/* ===== PARAGRAPH / BANNER ===== */
+
+h2{
+    font-size: 28px;
+}
+
+.para{
+    height: auto;
+    padding: 25px 15px;
+}
+
+.paragraph p,
+.paragrap p{
+    font-size: 18px;
+    text-align: center;
+}
+
+.button button{
+    display: block;
+    margin: 30px auto;
+    width: 180px;
+}
+
+/* ===== BOX / IMAGE SECTION ===== */
+
+.contain{
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.box{
+    width: 100%;
+    height: auto;
+}
+
+.logos img{
+    display: block;
+    margin: 15px auto;
+    height: 80px;
+}
+
+.boxs{
+    flex-direction: column;
+    gap: 30px;
+}
+
+.imgmain,
+.im img,
+.im1 img,
+.im2 img{
+    width: 100%;
+    height: 380px;
+}
+
+/* ===== JOURNAL / STORY ===== */
+
+.journalimg img{
+    width: 100%;
+    height: 380px;
+}
+
+.brewingvideo video{
+    width: 100%;
+    height: 400px;
+}
+
+.yourstorylogo img,
+.hed img,
+.im6 img,
+.imm img{
+    display: block;
+    margin: 20px auto;
+    width: 260px;
+    height: 180px;
+}
+
+.journal h1,
+.story h1{
+    font-size: 26px;
+}
+
+.paaara p,
+.headers p,
+.heed p{
+    font-size: 20px;
+    text-align: center;
+}
+
+.but button,
+.butt button{
+    display: block;
+    margin: 35px auto;
+    width: 150px;
+}
+
+/* ===== BACKGROUND IMAGE ===== */
+
+.backimg{
+    width: 100%;
+    height: 380px;
+}
+
+.p p{
+    font-size: 26px;
+    padding-top: 140px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+@media (max-width: 992px){
+
+    .containers{
+        display: block;
+        text-align: center;
+        padding: 20px 0;
+        height: auto;
+    }
+
+    .con p,
+    .nextcon{
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .i img{
+        margin: 20px auto;
+        display: block;
+        width: 40%;
+        height: auto;
+        
+    }
+
+    .i .contact p{
+        margin-left: 0;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .iicon p{
+        margin: 20px auto;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .iicon p i{
+        margin: 5px;
+    }
+    .foot p{
+        font-size: 14px;
+        padding-top: 12px;
+        height: 45px;
+    }
+}
+}
